@@ -1,0 +1,53 @@
+/* ==========================================
+   Random Walk — Layout
+   ========================================== */
+
+.walk-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  grid-template-rows: 1fr;
+  gap: 16px;
+  height: 100%;
+  padding: 16px;
+}
+
+/* --- Left sidebar --- */
+.walk-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.walk-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.walk-buttons > * {
+  flex: 1;
+}
+
+/* --- Right canvas area --- */
+.walk-canvases {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.walk-canvas-container {
+  flex: 1;
+  min-height: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #30363d;
+}
+
+.walk-graph-container {
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #30363d;
+}

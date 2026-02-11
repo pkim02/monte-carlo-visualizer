@@ -1,0 +1,40 @@
+.explanation-panel {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.explanation-panel__toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: transparent;
+  border: none;
+  color: #e6edf3;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.explanation-panel__toggle:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.explanation-panel__arrow {
+  font-size: 0.75rem;
+  transition: transform 0.2s ease;
+  color: #8b949e;
+}
+
+.explanation-panel__arrow.open {
+  transform: rotate(180deg);
+}
+
+.explanation-panel__content {
+  padding: 0 20px 16px;
+  color: #8b949e;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}

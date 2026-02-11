@@ -1,0 +1,53 @@
+/* Birthday Paradox — page layout */
+
+.birthday-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  grid-template-rows: 1fr;
+  gap: 16px;
+  height: 100%;
+  padding: 16px;
+}
+
+/* Left column: controls + explanation stacked vertically */
+.birthday-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.birthday-controls__buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.birthday-controls__buttons .btn {
+  flex: 1;
+}
+
+/* Right column: graph (flex-grow) + room visual (fixed 200px) */
+.birthday-visuals {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0; /* allow flex children to shrink */
+}
+
+.birthday-graph-container {
+  flex: 1 1 0;
+  min-height: 200px;
+  border: 1px solid var(--border, #30363d);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.birthday-room-container {
+  flex: 0 0 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border, #30363d);
+  border-radius: 8px;
+  overflow: hidden;
+}
